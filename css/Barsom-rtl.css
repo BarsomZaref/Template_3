@@ -1,0 +1,47 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "cairo", sans-serif;
+}
+/* Start Header  */
+.header .main-nav > li > a::before {
+    right: -100%;
+}
+.header .main-nav > li > a:hover::before {
+    right: 0;
+}
+.header .mega-menu .links li a i {
+    margin-left: 10px;
+}
+/* End Header */
+
+/* Start Testimonials */
+.testimonials .box img {
+    right: auto; /* إلغاء الـ right */
+    left: -10px; /* وضعها في الشمال */
+}
+/* End Testimonials */
+
+/* Start Team */
+.team .box::before,
+.team .box::after {
+    right: auto;
+    left: 0;
+}
+.team .box .info {
+    padding-right: 80px;
+}
+/* End Team */
+
+/* Start Skills */
+.our-skills .skill .the-progress span {
+  right: 0;
+}
+/* End Skills */
+
+/* Start Work Steps */
+.work-steps .container img {
+    margin-left: 100px;
+}
+/* End Work Steps */
